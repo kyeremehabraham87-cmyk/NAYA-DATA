@@ -1,0 +1,2 @@
+import Header from "@/components/Header";
+export default function PaymentVerify(){return <><Header/><main className="shell"><div className="panel form"><h2>Payment verification</h2><p className="muted">Your payment is confirmed by our secure server webhook. Refresh your dashboard shortly to see the updated wallet balance. If the balance does not update, contact support with your Paystack reference.</p><a className="btn" href="/dashboard">Go to dashboard</a></div></main></>;}
